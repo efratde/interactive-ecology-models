@@ -5,10 +5,10 @@ import PredatorPrey from '../models/predator-prey.tsx'
 import Dynamical from '../models/dynamical-systems-sim.tsx'
 
 const SIMS = [
+  ['Dynamical systems', Dynamical],
+  ['Predator–prey', PredatorPrey],
   ['Tilman resource competition', Tilman],
   ['Lotka–Volterra competition', LotkaVolterra],
-  ['Predator–prey', PredatorPrey],
-  ['Dynamical systems', Dynamical],
 ]
 
 export default function App() {

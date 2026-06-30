@@ -2,16 +2,20 @@
 
 A set of **interactive, browser-based simulations of foundational community-ecology models**, built as teaching tools for an undergraduate/graduate **Community Ecology** course (Prof. Merav Seifan, Ben-Gurion University). Each one lets a student manipulate parameters and watch the dynamics unfold in real time — turning textbook equations into something you can *play with*.
 
-Built in React / TypeScript (and one HTML build). No data — these are pure simulations, so they run entirely in the browser.
+Built in React / TypeScript. No data — these are pure simulations, so they run entirely in the browser.
+
+## ▶ Live demo
+
+**[efratde.github.io/interactive-ecology-models](https://efratde.github.io/interactive-ecology-models/)** — click and play with all four simulations directly in your browser (drag the sliders, hit Play, watch the dynamics).
 
 ## The models
 
 | Model | What it teaches | File |
 |------|------------------|------|
+| **Dynamical-systems simulation** | Numerical integration of population-dynamics models (symplectic / Euler integrators), basic vs. extended formulations | `models/dynamical-systems-sim.tsx` |
+| **Predator–prey dynamics** | A narrative interactive investigation — "Two Worlds: The Coexistence Mystery" — invasion analysis and why competing species coexist | `models/predator-prey.tsx` |
 | **Tilman resource competition** | Resource-ratio theory: R\*, zero-net-growth isoclines (ZNGI), consumption vectors, competitive exclusion vs. coexistence | `models/tilman-resource-competition.jsx` |
 | **Lotka–Volterra competition** | Intra- vs. interspecific competition, competition coefficients, the four outcomes of two-species competition | `models/lotka-volterra-competition.tsx` |
-| **Predator–prey dynamics** | Coupled population cycles, the effect of predation pressure, an "investigate it yourself" framing | `models/predator-prey.tsx` |
-| **Dynamical-systems simulation** | Numerical integration of population-dynamics models (symplectic / Euler integrators), basic vs. extended formulations | `models/dynamical-systems-sim.tsx` |
 
 ## Why these exist
 
