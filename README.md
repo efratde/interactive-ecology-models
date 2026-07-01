@@ -1,5 +1,8 @@
 # Interactive Simulations of Classical Ecology Models
 
+> **Portfolio demonstration — simulated data.** Every population trajectory, competition outcome, and resource level shown here (Lotka–Volterra competition, Tilman R\* resource competition, predator–prey dynamics) is generated live from classical textbook equations with illustrative parameters — the "species" and numbers are abstract teaching examples, not real organisms, field sites, or measurements. This is a portfolio teaching demo, not a real dataset.
+
+
 A set of **interactive, browser-based simulations of foundational community-ecology models**, built as teaching tools for an undergraduate/graduate **Community Ecology** course (Prof. Merav Seifan, Ben-Gurion University). Each one lets a student manipulate parameters and watch the dynamics unfold in real time — turning textbook equations into something you can *play with*.
 
 Built in React / TypeScript. No data — these are pure simulations, so they run entirely in the browser.
